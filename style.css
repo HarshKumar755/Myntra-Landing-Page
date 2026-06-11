@@ -1,0 +1,234 @@
+/* General Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Assistant', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* Header Styling */
+header {
+    height: 80px;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 4px 12px 0 rgba(0,0,0,.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 40px;
+}
+
+.logo img {
+    height: 36px;
+    margin-right: 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #282c3f;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    padding-bottom: 28px;
+    border-bottom: 4px solid transparent;
+}
+
+.nav-links a:hover {
+    border-bottom: 4px solid #ff3f6c;
+}
+
+.nav-links .studio {
+    position: relative;
+}
+
+.nav-links .studio span {
+    color: #ff3f6c;
+    font-size: 10px;
+    position: absolute;
+    top: -10px;
+    right: -25px;
+}
+
+/* Search Bar */
+.search-bar {
+    flex-grow: 1;
+    margin: 0 60px;
+    background: #f5f5f6;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+.search-bar i {
+    color: #696e79;
+    font-size: 14px;
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    width: 100%;
+    padding-left: 15px;
+    font-size: 14px;
+}
+
+/* User Actions */
+.user-actions {
+    display: flex;
+    gap: 30px;
+}
+
+.action-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.action-item i {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.action-item span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Promotion Banner */
+.top-banner {
+    background: linear-gradient(90deg, #ff5722 0%, #d84315 100%);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.flat-text {
+    font-size: 40px;
+    font-weight: 800;
+    margin-right: 20px;
+}
+
+.purchase-text {
+    font-size: 24px;
+}
+
+/* Hero Banner */
+.hero-banner {
+    width: 100%;
+    position: relative;
+}
+
+.hero-image-container {
+    width: 100%;
+    position: relative;
+}
+
+.hero-image-container img {
+    width: 100%;
+    display: block;
+}
+
+.hero-buttons {
+    position: absolute;
+    bottom: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 400px; /* Adjust based on model positioning */
+}
+
+.btn-cta {
+    background: #fff;
+    color: #333;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Brands Section */
+.brand-strip {
+    padding: 20px 0;
+    background: #fff;
+    border-bottom: 1px solid #eaeaec;
+}
+
+.brand-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border: 2px solid #333;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 10px 40px;
+    border-radius: 50px;
+}
+
+.powered-by {
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.brand-logos {
+    display: flex;
+    gap: 20px;
+}
+
+/* Bank Offer */
+.bank-offer {
+    text-align: center;
+    padding: 20px;
+}
+
+.bank-offer img {
+    max-width: 90%;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Side Tab */
+.side-tab {
+    position: fixed;
+    right: 0;
+    top: 60%;
+    background: #535766;
+    color: white;
+    padding: 15px 10px;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.side-tab i {
+    margin-top: 10px;
+}
